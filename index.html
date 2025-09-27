@@ -1,0 +1,37 @@
+<doctyoehtml>
+  <html lang="en">
+    <head>
+      <meta charset="UTF-8" />
+      <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+      <title>CSS Gradient Generator</title>
+      <link rel="stylesheet" href="style.css" />
+    </head>
+    <body>
+      <div class="container">
+        <h2>CSS Gradient Generator</h2>
+        <div class="gradient-box"></div>
+        <div class="direction-controls">
+          <label for="direction">Direction:</label>
+          <select id="direction">
+            <option value="to right">To Right</option>
+            <option value="to left">To Left</option>
+            <option value="to top">To Top</option>
+            <option value="to bottom">To Bottom</option>
+            <option value="to top right">To Top Right</option>
+            <option value="to bottom left">To Bottom Left</option>
+          </select>
+        </div>
+        <div class="color-inputs">
+          <input type="color" id="color1" value="#FF0000" />
+          <input type="color" id="color2" value="#0000FF" />
+        </div>
+        <button id="generate-btn">Generate Gradient</button>
+        <div class="output-box">
+          <textarea id="css-code" rows="5" readonly></textarea>
+          <button id="copy-btn">Copy Code</button>
+        </div>
+      </div>
+      <script src="script.js"></script>
+    </body>
+  </html>
+</doctyoehtml>
